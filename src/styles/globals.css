@@ -1439,10 +1439,8 @@ input[type="date" ] {
 
     background: #fff;       /* 기본 배경색 지정-투명도가 모두 적용되지 않았을 때 색상 */
     background: rgba(255,255,255,0.9);       /* RGBa 적용 - Firefox, Chrome, Safari, Opera ... */
-    background: transparent !ie;       /* IE에서 Filter적용을 위해 배경을 지움 */
     zoom:1;  	/* 정상적인 Filter적용을 위해 zoom:1을 적용 */
 
-    filter: progid:DXImageTransform.Microsoft.Alpha(opacity=90); /* this works in IE6, IE7, and IE8 */
     -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(opacity=90)"; /* this works in IE8 only */
 }
 
